@@ -1,0 +1,14 @@
+{
+  "name": "yinchuan-roulette",
+  "version": "1.0.0",
+  "description": "今天去哪玩？银川随机选择器",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
